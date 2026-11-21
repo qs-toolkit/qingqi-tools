@@ -3,7 +3,7 @@ const fs = require('node:fs'), os = require('node:os'), path = require('node:pat
 const { checkCollection } = require('../tools/composite.cjs');
 const base = path.resolve(__dirname, '../collections/composite/v1');
 const currentIndex = JSON.parse(fs.readFileSync(path.join(base, 'index.json'), 'utf8'));
-const entry = currentIndex.packs.find(p => p.id === 'quietstart.splash-ad');
+const entry = currentIndex.packs.find(p => p.id === 'quietstart.splash-skip');
 const source = JSON.parse(fs.readFileSync(path.join(base, entry.releases[0].url), 'utf8'));
 function fixture(t, edit) {
   const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'quietstart-collection-'));
@@ -22,6 +22,32 @@ test('signed declarative package is admitted without placeholder JavaScript', t 
   assert.equal(checkCollection(fixture(t)).packages, 1);
   assert.equal(checkCollection(base).packages, currentIndex.packs.length);
   assert.equal(checkCollection(path.join(base, 'latest')).packages, currentIndex.packs.length);
+});
+test('splash V8 replaces the old listing in every composite index under a new signer', () => {
+  const previous = JSON.parse(fs.readFileSync(path.join(base, 'packs/quietstart.splash-ad/7.json'), 'utf8'));
+  const field = (envelope, name) => JSON.parse(envelope.files.find(row => row.path === name).text);
+  const priorSigner = field(previous, 'signature.json'), nextSigner = field(source, 'signature.json');
+  assert.notEqual(priorSigner.publicKey, nextSigner.publicKey);
+  const rules = field(source, 'rules.json'), manifest = field(source, 'manifest.json');
+  assert.equal(manifest.entries.rules, 'rules.json');
+  assert.equal(manifest.publisher.keyId, nextSigner.keyId);
+  assert.deepEqual(manifest.requires, field(previous, 'manifest.json').requires);
+  assert.equal(rules.when.windowMs, 6000);
+  assert.equal(rules.executionPolicy.verifyAfterInput, false);
+  assert.equal(rules.executionPolicy.idleBudget.legacyImport, undefined);
+  assert.ok(rules.steps.some(step => step.need?.evidence?.text?.includes('互动广告')));
+  for (const [directory, names] of [
+    [path.join(base, '..'), ['index.json']],
+    [base, ['index.json', 'index-130047.json']],
+    [path.join(base, 'latest'), ['index.json', 'index-130047.json']]
+  ]) {
+    for (const name of names) {
+      const index = JSON.parse(fs.readFileSync(path.join(directory, name), 'utf8'));
+      assert.equal(index.packs.some(row => row.id === 'quietstart.splash-ad'), false);
+      assert.deepEqual(index.packs.filter(row => row.id === entry.id), [entry]);
+    }
+    assert.deepEqual(JSON.parse(fs.readFileSync(path.join(directory, entry.releases[0].url), 'utf8')), source);
+  }
 });
 test('changed rule bytes fail even when outer collection digest is updated', t => {
   const folder = fixture(t, envelope => { envelope.files.find(f => f.path === 'rules.json').text += ' '; });
