@@ -1,26 +1,33 @@
-const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
-const singles=read('index.json'),ledger=read('collections/composite/v1/VERSIONS.json');
-const payload=p=>new Map(read(p).files.map(f=>[f.path,f.text]));
-for(const channel of ledger.channels){
- test(channel+' initial versions follow the single-config index +1 and content revisions increase monotonically',()=>{
-  assert.equal(ledger.strategy,'single-config-current-index-plus-one');const index=read(channel+'/index.json');assert.equal(index.packs.length,14);
-  for(const pack of index.packs){
-   const single=singles.packs.find(p=>p.id===pack.id),row=ledger.packs.find(p=>p.id===pack.id);assert.ok(single&&row,pack.id);
-   const release=pack.releases[0];assert.equal(release.version,single.version+1+(row.revision??0),pack.id);assert.equal(release.version,row.version);assert.equal(row.baselineVersion,single.version);
-   assert.equal(release.url,'packs/'+pack.id+'/'+release.version+'.json');
-  }
- });
- test(channel+' preserves configuration and compatibility across recorded content revisions',()=>{
-  const index=read(channel+'/index.json');for(const pack of index.packs){
-   const release=pack.releases[0],next=payload(channel+'/'+release.url),previous=payload(channel+'/packs/'+pack.id+'/1.json');assert.deepEqual([...next.keys()],[...previous.keys()]);
-   for(const [name,text]of next){
-    if(['files.json','signature.json'].includes(name))continue;
-    if(['manifest.json','rules.json'].includes(name)){const a=JSON.parse(text),b=JSON.parse(previous.get(name));assert.equal(a.version,release.version);a.version=b.version;assert.deepEqual(a,b,pack.id+'/'+name);}
-    else if(name==='main.mjs'&&(ledger.packs.find(p=>p.id===pack.id).revision??0)>0) assert.equal(crypto.createHash('sha256').update(text).digest('hex'),ledger.packs.find(p=>p.id===pack.id).scriptSha256,'approved script revision');
-    else assert.equal(text,previous.get(name),pack.id+'/'+name);
-   }
-   const a=JSON.parse(next.get('signature.json')),b=JSON.parse(previous.get('signature.json'));assert.equal(a.publicKey,b.publicKey);assert.equal(a.keyId,b.keyId);
-  }
- });
+const test = require('node:test'), assert = require('node:assert/strict');
+const fs = require('node:fs'), path = require('node:path');
+const { checkCollection } = require('../tools/composite.cjs');
+
+const base = path.resolve(__dirname, '../collections/composite');
+const readIndex = name => JSON.parse(fs.readFileSync(path.join(base, name), 'utf8'));
+
+function selectVersion(index, id, host) {
+  const pack = index.packs.find(row => row.id === id);
+  return Math.max(...pack.releases.filter(release => release.minAppVersionCode <= host &&
+    (release.maxAppVersionCode === undefined || release.maxAppVersionCode >= host)).map(release => release.version));
 }
+
+test('modern subscriptions use one signed catalog and preserve compatible package releases', () => {
+  assert.equal(fs.existsSync(path.join(base, 'v1')), false);
+  assert.equal(checkCollection(base).packages, 14);
+  const index = readIndex('index.json');
+  assert.equal(selectVersion(index, 'quietstart.harmony-star-assistant', 130047), 13);
+  assert.equal(selectVersion(index, 'quietstart.music-free-member-install', 130046), 6);
+  assert.equal(selectVersion(index, 'quietstart.music-free-member-install', 130047), 8);
+  assert.equal(selectVersion(index, 'quietstart.taobao-taojinbi-earn', 130049), 7);
+  assert.equal(selectVersion(index, 'quietstart.taobao-taojinbi-earn', 130050), 12);
+});
+
+test('historical release addresses and their original signatures stay readable', () => {
+  const archive = readIndex('index-legacy.json');
+  const current = readIndex('index.json');
+  assert.equal(checkCollection(base, 'index-legacy.json').releases, 125);
+  const oldMusic = archive.packs.find(row => row.id === 'quietstart.music-free-member-install').releases.find(row => row.version === 8);
+  const newMusic = current.packs.find(row => row.id === 'quietstart.music-free-member-install').releases.find(row => row.version === 8);
+  assert.notEqual(newMusic.sha256, oldMusic.sha256);
+  assert.equal(newMusic.url, 'packs/quietstart.music-free-member-install/8-' + newMusic.sha256 + '.json');
+});

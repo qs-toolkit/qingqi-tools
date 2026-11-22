@@ -4,7 +4,7 @@
   "channels": [
     {
       "minAppVersionCode": 130004,
-      "url": "collections/composite/v1/index.json"
+      "url": "collections/composite/index.json"
     }
   ]
 }

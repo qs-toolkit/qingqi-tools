@@ -5,8 +5,8 @@ const fs = require('node:fs'), path = require('node:path'), crypto = require('no
 const sha = text => crypto.createHash('sha256').update(text).digest('hex');
 const canonical = v => v === null || typeof v !== 'object' ? JSON.stringify(v) : Array.isArray(v) ? '[' + v.map(canonical).join(',') + ']' : '{' + Object.keys(v).sort().map(k => JSON.stringify(k) + ':' + canonical(v[k])).join(',') + '}';
 const ensure = (condition, message) => { if (!condition) throw Error(message); };
-function checkCollection(directory) {
-  const index = JSON.parse(fs.readFileSync(path.join(directory, 'index.json'), 'utf8'));
+function checkCollection(directory, indexName = 'index.json') {
+  const index = JSON.parse(fs.readFileSync(path.join(directory, indexName), 'utf8'));
   ensure(index.schema === 2 && Array.isArray(index.packs) && index.packs.length > 0 && index.packs.length <= 32, 'invalid-collection-index');
   let total = 0; const ids = new Set(), publishers = new Set();
   for (const pack of index.packs) {

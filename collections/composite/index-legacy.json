@@ -1,0 +1,2445 @@
+{
+  "schema": 2,
+  "name": "轻启复合工具包合集",
+  "packs": [
+    {
+      "id": "kugou-concept-daily-checkin",
+      "name": "酷狗概念版每日签到",
+      "releases": [
+        {
+          "version": 6,
+          "url": "packs/kugou-concept-daily-checkin/6.json",
+          "sha256": "ef0f6d0b7bce4eaa229b18c7b2c296a6854ff42808d7f89995dc84e60dd8a991",
+          "minAppVersionCode": 129115,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 7,
+          "url": "packs/kugou-concept-daily-checkin/7.json",
+          "sha256": "8a1aa0a4165c508c7b74a95e7b430d8efec0a3945538b463ee3462ee197a09e3",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 8,
+          "url": "packs/kugou-concept-daily-checkin/8.json",
+          "sha256": "3360b615021d73ff2df35883acc942a0c13e5c1d964703cb23bee0ff482b49d6",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 10,
+          "url": "packs/kugou-concept-daily-checkin/10.json",
+          "sha256": "ad2f72e7d9ea4d189d4db6dd70fd4a803a10a1c5261a8ec9a81cdc6625e3c61e",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 11,
+          "url": "packs/kugou-concept-daily-checkin/11.json",
+          "sha256": "e87895dd331a3171194cad338779db322b11c710caee6a52c0d93e4f477cafe8",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 12,
+          "url": "packs/kugou-concept-daily-checkin/12.json",
+          "sha256": "6b3765cbfef79b9cf6d1925f389afac52c801e5c36737ee0f26306cdf08328eb",
+          "minAppVersionCode": 129202,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2",
+              "input.select.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.cloud-space-50gb-install",
+      "name": "云盘免费领50GB安装任务",
+      "releases": [
+        {
+          "version": 4,
+          "url": "packs/quietstart.cloud-space-50gb-install/4.json",
+          "sha256": "51fe59e5df320d75e054e76f4edf3d6bcbd16675a358f1e392528734e5c45fc3",
+          "minAppVersionCode": 129115,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 5,
+          "url": "packs/quietstart.cloud-space-50gb-install/5.json",
+          "sha256": "6b58eea804fb5c67d4332336d30f99d43115f9fa6450aa94749a763d045a2b2a",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 6,
+          "url": "packs/quietstart.cloud-space-50gb-install/6.json",
+          "sha256": "a1c92694cb346e7207b13b68513e08b5bc8274bb11df69e32c54a687840e0735",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 7,
+          "url": "packs/quietstart.cloud-space-50gb-install/7.json",
+          "sha256": "14b2a38bbe1bbef7d6230ed019d8077c2efefd1343645c54fcd6a269ffe492a0",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 8,
+          "url": "packs/quietstart.cloud-space-50gb-install/8.json",
+          "sha256": "41a38ea8c1eecbabb3e4bf8ab81c126b4e8f3fe8897b08ac485096b2de67cd6c",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 12,
+          "url": "packs/quietstart.cloud-space-50gb-install/12.json",
+          "sha256": "3c097deff4a48a35253285fa01c2da2ebc4645acc3afacd4a9e22ae25dec3d2b",
+          "minAppVersionCode": 129175,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.content-scope.v1"
+            ]
+          }
+        },
+        {
+          "version": 13,
+          "url": "packs/quietstart.cloud-space-50gb-install/13.json",
+          "sha256": "ffc1747ff5c7c3f901aa63e5d142d3d05c9cf49a19b20635a2ea6bb721990fbb",
+          "minAppVersionCode": 129175,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.content-scope.v1"
+            ]
+          }
+        },
+        {
+          "version": 14,
+          "url": "packs/quietstart.cloud-space-50gb-install/14.json",
+          "sha256": "41a1d2af7b9b49a43beb82e5c73e75d64912522ce6cd3fcd626ca805ac3cc542",
+          "minAppVersionCode": 129196,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.event-scene.v1",
+              "query.content-scope.v1"
+            ]
+          }
+        },
+        {
+          "version": 17,
+          "url": "packs/quietstart.cloud-space-50gb-install/17.json",
+          "sha256": "652c61204a73a1d7fe6da6c0829c9d2831a4ba0cb16617143bb2a80cf049c86d",
+          "minAppVersionCode": 129202,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "query.content-scope.v1",
+              "input.select.v1",
+              "input.select-bound.v1"
+            ]
+          }
+        },
+        {
+          "version": 18,
+          "url": "packs/quietstart.cloud-space-50gb-install/18.json",
+          "sha256": "1ee11a99b1ccc229a8e467042435f1c89ed779acdd8d9db7cdc3ae2587ec657f",
+          "minAppVersionCode": 129202,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "query.content-scope.v1",
+              "input.select.v1",
+              "input.select-bound.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.harmony-star-assistant",
+      "name": "鸿蒙星空小助手",
+      "releases": [
+        {
+          "version": 28,
+          "url": "packs/quietstart.harmony-star-assistant/28.json",
+          "sha256": "4c2e36b199dd62a97cd9f840078c4ff2e23ef9937db579e31b66539827d3094a",
+          "minAppVersionCode": 129145,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-actor.v1",
+              "config.v1",
+              "config-labels.v1",
+              "presentation-styles.v1",
+              "task-actor-codec.v1",
+              "task-actor-vision.v1",
+              "task-actor-image-template.v1",
+              "task-actor-image-components.v1",
+              "task-actor-context.v1"
+            ]
+          }
+        },
+        {
+          "version": 29,
+          "url": "packs/quietstart.harmony-star-assistant/29.json",
+          "sha256": "fbf8315cf846779c46fa855cf271990a58a5e6e98e41157767d9129bd39cc64c",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-actor.v1",
+              "config.v1",
+              "config-labels.v1",
+              "config-layout.v1",
+              "presentation-styles.v1",
+              "task-actor-codec.v1",
+              "task-actor-vision.v1",
+              "task-actor-image-template.v1",
+              "task-actor-image-components.v1",
+              "task-actor-context.v1"
+            ]
+          }
+        },
+        {
+          "version": 30,
+          "url": "packs/quietstart.harmony-star-assistant/30.json",
+          "sha256": "d39f7beda0eeefcee81a5092e4c739ffb1130d4c9fd7a62a465daf67f7893744",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-actor.v1",
+              "config.v1",
+              "config-labels.v1",
+              "config-layout.v1",
+              "presentation-styles.v1",
+              "task-actor-codec.v1",
+              "task-actor-vision.v1",
+              "task-actor-image-template.v1",
+              "task-actor-image-components.v1",
+              "task-actor-context.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.movie-free-member-install",
+      "name": "视频免会员安装任务",
+      "releases": [
+        {
+          "version": 3,
+          "url": "packs/quietstart.movie-free-member-install/3.json",
+          "sha256": "14dd381be76ce064975fd50b1bc917044044e18baf2490bfa8dc43d2e78b38da",
+          "minAppVersionCode": 129115,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 4,
+          "url": "packs/quietstart.movie-free-member-install/4.json",
+          "sha256": "0f41e6ff7dbd2902e44a39e0ba573fa7903a53df0569fe26de65593697500e69",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 5,
+          "url": "packs/quietstart.movie-free-member-install/5.json",
+          "sha256": "71db7151c6524e0a601a0c9e0b8c34732a3a0bd6f13a05b5d6b1aa227ad60148",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 6,
+          "url": "packs/quietstart.movie-free-member-install/6.json",
+          "sha256": "a325f3abf0fe4d91418a1b8429425d281fc5d84d9c0a9f37ea4e7a545b594d18",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 7,
+          "url": "packs/quietstart.movie-free-member-install/7.json",
+          "sha256": "d7a966ab7dd4a3a66228822d0b1182eebb82ea51e93d2734863de6102b9b43af",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 8,
+          "url": "packs/quietstart.movie-free-member-install/8.json",
+          "sha256": "35f35a5731b16d66864f66098c57b0fb4fab6b2701f6890ca66fb88d5a92f1f4",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 9,
+          "url": "packs/quietstart.movie-free-member-install/9.json",
+          "sha256": "7bf01b527a2d61392c27c4ac31390c14a24ede22c4daf6d70c993ab4c4aca0c7",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 10,
+          "url": "packs/quietstart.movie-free-member-install/10.json",
+          "sha256": "3e215445ad81cbaaf0eb44a2df6690d607ad7b40c4126b81082ab4f08c621963",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 11,
+          "url": "packs/quietstart.movie-free-member-install/11.json",
+          "sha256": "8920fb18f3d6c06433a4daea20b5bc13f85bbf0d74181a14c43405984ef5ce8b",
+          "minAppVersionCode": 129196,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.event-scene.v1"
+            ]
+          }
+        },
+        {
+          "version": 14,
+          "url": "packs/quietstart.movie-free-member-install/14.json",
+          "sha256": "e3328b1f9c8bcc67f8f9a2615ec4a2ab4f02972bfbf95e372c56c1263ba3b316",
+          "minAppVersionCode": 129202,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "input.select.v1",
+              "input.select-bound.v1"
+            ]
+          }
+        },
+        {
+          "version": 15,
+          "url": "packs/quietstart.movie-free-member-install/15.json",
+          "sha256": "03eb38501ea0978f2b903038f09ad7d1a22f35b7d5497d06f14bcf88f2f4b6f9",
+          "minAppVersionCode": 129202,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "input.select.v1",
+              "input.select-bound.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.music-free-member-install",
+      "name": "音乐免会员安装任务",
+      "releases": [
+        {
+          "version": 5,
+          "url": "packs/quietstart.music-free-member-install/5.json",
+          "sha256": "04a7168ddf5f5635d4c941aeedfbb219e38b58685ffeb2bb1ddec23edc448272",
+          "minAppVersionCode": 129115,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 6,
+          "url": "packs/quietstart.music-free-member-install/6.json",
+          "sha256": "6d03fed13c591e8e5b4f6fbe45787818b838299f3cd2dd820900bf30f1b1e3e5",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 7,
+          "url": "packs/quietstart.music-free-member-install/7.json",
+          "sha256": "be62cd9044e5495d3a333a51794f04749a707c7b6ab6dea141784e974940a2fc",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 8,
+          "url": "packs/quietstart.music-free-member-install/8.json",
+          "sha256": "09a454a9f8df17c12d938f5881d64ab395ac7379b04fc5d0719fc929310fd0d2",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 9,
+          "url": "packs/quietstart.music-free-member-install/9.json",
+          "sha256": "41b09e7e07c28aed105fb130ecf15d2c3aabc5a0d12f1189b73fa7293b0f3573",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 10,
+          "url": "packs/quietstart.music-free-member-install/10.json",
+          "sha256": "1778dd99e3064f230605b3cb5be42567e25bd0ea5977e0b81f4d9654f3f8954e",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 11,
+          "url": "packs/quietstart.music-free-member-install/11.json",
+          "sha256": "73cb3c5dc88aba1cd3398af7024313a4a02d5f903f79dae9f6bccd5cfb150d04",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 12,
+          "url": "packs/quietstart.music-free-member-install/12.json",
+          "sha256": "9bc63ee69de4de92eb345b09f9e38d8e1aa1d55c2bdb2d9d441a404af7f63543",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 13,
+          "url": "packs/quietstart.music-free-member-install/13.json",
+          "sha256": "3410f16758b37ebcbfd134f9b6d6cd544331d6e12ba53606e59d14e5bc0ca0ec",
+          "minAppVersionCode": 129196,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.event-scene.v1"
+            ]
+          }
+        },
+        {
+          "version": 16,
+          "url": "packs/quietstart.music-free-member-install/16.json",
+          "sha256": "adc107a3fa5ae9a3cbe3b04d5a8e848c71c6a8bef11777607d00fba87ddc5669",
+          "minAppVersionCode": 129202,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "input.select.v1",
+              "input.select-bound.v1"
+            ]
+          }
+        },
+        {
+          "version": 17,
+          "url": "packs/quietstart.music-free-member-install/17.json",
+          "sha256": "3332476894d0f9277fcd071e19b7071873aa0d2259cebca7aa733b7169e3bcc1",
+          "minAppVersionCode": 129202,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "input.select.v1",
+              "input.select-bound.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.qidian-welfare-center",
+      "name": "起点读书福利中心任务奖励",
+      "releases": [
+        {
+          "version": 21,
+          "url": "packs/quietstart.qidian-welfare-center/21.json",
+          "sha256": "5285b7e04d11865c30ab0c4df2644910c6b3716241398750a24e5d7ac9b327de",
+          "minAppVersionCode": 129118,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 22,
+          "url": "packs/quietstart.qidian-welfare-center/22.json",
+          "sha256": "e7df7c19b5ba8425a499ef430fe692dd82367b69ac26d70dc4e8bcf09ea82523",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 24,
+          "url": "packs/quietstart.qidian-welfare-center/24.json",
+          "sha256": "8a0c2dab98f9163b8112a7fcd89c9ddd4582e77feb15e9ecdc00cbc9c59c72d0",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 26,
+          "url": "packs/quietstart.qidian-welfare-center/26.json",
+          "sha256": "9368b5deda5ab347c4effa340c2e64a9c44d028659fc7cfff43a607683a29209",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 27,
+          "url": "packs/quietstart.qidian-welfare-center/27.json",
+          "sha256": "f86416ffe9a7d608ffa71b2dbf50529b978accaf7cdc83c3101278a998e7dbfa",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 28,
+          "url": "packs/quietstart.qidian-welfare-center/28.json",
+          "sha256": "33fa226f56b91d565a13bee5b9214929770ab70ae952bbdbce5b3ffc1312ac47",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 29,
+          "url": "packs/quietstart.qidian-welfare-center/29.json",
+          "sha256": "87b00631876486e16b2af8a22b06b07bf662f5ae7bd2ce15754fe442d16fb54a",
+          "minAppVersionCode": 129179,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2"
+            ]
+          }
+        },
+        {
+          "version": 30,
+          "url": "packs/quietstart.qidian-welfare-center/30.json",
+          "sha256": "c1d3c89cee8c9134d08aafac79955f59ac74a3bf67a38f8b95b95806e4f31120",
+          "minAppVersionCode": 129179,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2"
+            ]
+          }
+        },
+        {
+          "version": 31,
+          "url": "packs/quietstart.qidian-welfare-center/31.json",
+          "sha256": "972ad1dea062164082a8919aa972634448560ccec5ed3ed9cdc0b780e9667614",
+          "minAppVersionCode": 129179,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2"
+            ]
+          }
+        },
+        {
+          "version": 32,
+          "url": "packs/quietstart.qidian-welfare-center/32.json",
+          "sha256": "15d05765e8d4a49346bf298c83e99f9303de9dfcf04a736a541a510a9e6abf01",
+          "minAppVersionCode": 129189,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2",
+              "action-visit-receipts.v1"
+            ]
+          }
+        },
+        {
+          "version": 33,
+          "url": "packs/quietstart.qidian-welfare-center/33.json",
+          "sha256": "0a7168c82738f2e332388e0ddcf87bbe8dae37931402ce59baab1601ceb709b9",
+          "minAppVersionCode": 129196,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "action-visit-receipts.v1"
+            ]
+          }
+        },
+        {
+          "version": 34,
+          "url": "packs/quietstart.qidian-welfare-center/34.json",
+          "sha256": "59dbc325c238a9062d2010f34440f378c28f94085d39a1e633b1d60d6a30b7fe",
+          "minAppVersionCode": 129200,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "action-visit-receipts.v1",
+              "input.select.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.qishui-membership-rewards",
+      "name": "汽水音乐免费畅听广告奖励",
+      "releases": [
+        {
+          "version": 6,
+          "url": "packs/quietstart.qishui-membership-rewards/6.json",
+          "sha256": "82c5a1ea4f0cc5c4701ef081111eff0287fdab817b5819de4f14e0667835d946",
+          "minAppVersionCode": 129115,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 7,
+          "url": "packs/quietstart.qishui-membership-rewards/7.json",
+          "sha256": "4e4cc53e2621c734c45a00697fe661f99edf025f3c7311ea607ac51dcd635361",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 8,
+          "url": "packs/quietstart.qishui-membership-rewards/8.json",
+          "sha256": "d8da8290652ba6bfe9fddf0eea2c5be6d44b5b8dfb383947711e6f23a457217c",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 10,
+          "url": "packs/quietstart.qishui-membership-rewards/10.json",
+          "sha256": "3108b1bc4e6644bad06473c115575cd4e7f40e04131ef89e93b43ffaf6b48712",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 11,
+          "url": "packs/quietstart.qishui-membership-rewards/11.json",
+          "sha256": "910fcd4a66c5c2849a80e8b27901542b34e22c3da042eda3ce2592b656781090",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 12,
+          "url": "packs/quietstart.qishui-membership-rewards/12.json",
+          "sha256": "18725680a1790a4ece78625a3b8639115f2b94dff04f9cee6a6299da9d01d2ed",
+          "minAppVersionCode": 129203,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.ocr-frame-reuse.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.qqmusic-coin-center",
+      "name": "QQ音乐金币中心",
+      "releases": [
+        {
+          "version": 22,
+          "url": "packs/quietstart.qqmusic-coin-center/22.json",
+          "sha256": "7341578f1f5347aabce6e1e61f86019fb13e61e752e26a302fc1c9001667593a",
+          "minAppVersionCode": 129118,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 23,
+          "url": "packs/quietstart.qqmusic-coin-center/23.json",
+          "sha256": "e857a71dab47af7c2983af1f7dbd912b48c60f79162b473ec6de89dbad7d1a1d",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 29,
+          "url": "packs/quietstart.qqmusic-coin-center/29.json",
+          "sha256": "44a3cb960177fe75a3c59856c13ff9f4d2bd9eead3437faf3690516eca02510b",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 30,
+          "url": "packs/quietstart.qqmusic-coin-center/30.json",
+          "sha256": "11cc46bd651fd1b28589bdb3017474cdbc05d9ef34d81bb664de4ba2b9b428d0",
+          "minAppVersionCode": 129160,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "query.snapshot-refs.v1"
+            ]
+          }
+        },
+        {
+          "version": 33,
+          "url": "packs/quietstart.qqmusic-coin-center/33.json",
+          "sha256": "97af29a4bd4d65eff40fd4397b26e0c146f3f6dd6e55cf705b1d5357fb946db1",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1"
+            ]
+          }
+        },
+        {
+          "version": 34,
+          "url": "packs/quietstart.qqmusic-coin-center/34.json",
+          "sha256": "306e8c09535b66e727a9ccff6a3d5e69e0dbacc906755d58956796834cc40a9c",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1"
+            ]
+          }
+        },
+        {
+          "version": 39,
+          "url": "packs/quietstart.qqmusic-coin-center/39.json",
+          "sha256": "fbf445cbcec75abadcf7ff936cadf674b440f9b6cf9fa6ebe7761fa14a46d99a",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1"
+            ]
+          }
+        },
+        {
+          "version": 43,
+          "url": "packs/quietstart.qqmusic-coin-center/43.json",
+          "sha256": "1ab9c1b973b1e089b46d43dfec2ae4467e5f589fa8067c886864416ab4bc6fb0",
+          "minAppVersionCode": 129175,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1"
+            ]
+          }
+        },
+        {
+          "version": 44,
+          "url": "packs/quietstart.qqmusic-coin-center/44.json",
+          "sha256": "aeb782f086bb8f70b39c4797ac086305f85e2af61a21a10b89af005ce8b02621",
+          "minAppVersionCode": 129175,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1"
+            ]
+          }
+        },
+        {
+          "version": 46,
+          "url": "packs/quietstart.qqmusic-coin-center/46.json",
+          "sha256": "62594f9d9a0e0d6a4ab7662e0b320a0674e9a2189ab87c9d624d955b8a958e9a",
+          "minAppVersionCode": 129175,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1"
+            ]
+          }
+        },
+        {
+          "version": 55,
+          "url": "packs/quietstart.qqmusic-coin-center/55.json",
+          "sha256": "6d7c9f81a82663e46c77b7efcf9df9806c27d51e8b413808009b1f0806220f0a",
+          "minAppVersionCode": 129178,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1"
+            ]
+          }
+        },
+        {
+          "version": 56,
+          "url": "packs/quietstart.qqmusic-coin-center/56.json",
+          "sha256": "1165da2182d1ffce5dd6417e625b9bbd2026d38e557dfee363d0bdd8bd574233",
+          "minAppVersionCode": 129179,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2"
+            ]
+          }
+        },
+        {
+          "version": 57,
+          "url": "packs/quietstart.qqmusic-coin-center/57.json",
+          "sha256": "b8a5d73a8919eef00aaa1c4cf658f85476ecab3eacfa41ae057d84e0015014a1",
+          "minAppVersionCode": 129179,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2"
+            ]
+          }
+        },
+        {
+          "version": 59,
+          "url": "packs/quietstart.qqmusic-coin-center/59.json",
+          "sha256": "d20faf185f4a5c4ef3651a03dd9bf8f37e6b4b10aff5e6ee9a304088ece86916",
+          "minAppVersionCode": 129179,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2"
+            ]
+          }
+        },
+        {
+          "version": 60,
+          "url": "packs/quietstart.qqmusic-coin-center/60.json",
+          "sha256": "906bfa00a3a3ccf430fd9133ccf5fb23408d116edde7463bf07484fa42de39f1",
+          "minAppVersionCode": 129179,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2"
+            ]
+          }
+        },
+        {
+          "version": 61,
+          "url": "packs/quietstart.qqmusic-coin-center/61.json",
+          "sha256": "3aa41c32f45e0387ccc82894f86a3567fb4cc843e95cd6e5ef43b6eb22386b7d",
+          "minAppVersionCode": 129189,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "action-visit-receipts.v1"
+            ]
+          }
+        },
+        {
+          "version": 62,
+          "url": "packs/quietstart.qqmusic-coin-center/62.json",
+          "sha256": "34fa1c681c4221b000ecdd0894a490fa77d959569a5ac8f82f339733621429ba",
+          "minAppVersionCode": 129192,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "action-visit-receipts.v1",
+              "input.query-tap.v1"
+            ]
+          }
+        },
+        {
+          "version": 63,
+          "url": "packs/quietstart.qqmusic-coin-center/63.json",
+          "sha256": "f1777f860537d060ae81bf7192b5bad815952d18f30191e899080ac39cca1e76",
+          "minAppVersionCode": 129196,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "action-visit-receipts.v1",
+              "input.query-tap.v1"
+            ]
+          }
+        },
+        {
+          "version": 64,
+          "url": "packs/quietstart.qqmusic-coin-center/64.json",
+          "sha256": "4d597c379dac28af47647f10b8258cccc8bcfdbf44821255dc34c34cb3599a84",
+          "minAppVersionCode": 129199,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "action-visit-receipts.v1",
+              "input.query-tap.v1",
+              "input.select.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.qqmusic-free-listen-video",
+      "name": "QQ音乐免会员视频任务",
+      "releases": [
+        {
+          "version": 9,
+          "url": "packs/quietstart.qqmusic-free-listen-video/9.json",
+          "sha256": "87ac962124164806bdd01c4d2faaf837b5441c51f61c85d3e8d2983241d0cc74",
+          "minAppVersionCode": 129118,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 10,
+          "url": "packs/quietstart.qqmusic-free-listen-video/10.json",
+          "sha256": "cc8b6896ab1fac2f40de148b9cc03e77571abb91b9329043e76d884c5fcc3dbc",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 11,
+          "url": "packs/quietstart.qqmusic-free-listen-video/11.json",
+          "sha256": "217ca6e1c1483e7b4df07a1d4d7596df5919bd65ffb2af73513ed5c9b5999b24",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 13,
+          "url": "packs/quietstart.qqmusic-free-listen-video/13.json",
+          "sha256": "152cf30d00f0d2f1778bccb614a79058da82da4d74d43ef5b75ddf6fe32cfa20",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 14,
+          "url": "packs/quietstart.qqmusic-free-listen-video/14.json",
+          "sha256": "366d1d4d1c2d531b1008d9f0e093143dfc12b4eb24046090180472cc772f4b27",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 15,
+          "url": "packs/quietstart.qqmusic-free-listen-video/15.json",
+          "sha256": "c3dec588795e643c57addb18d231293ec96f674b28a3885e4b3f78bce74f73b3",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 16,
+          "url": "packs/quietstart.qqmusic-free-listen-video/16.json",
+          "sha256": "19b045ccc9737a163b33a55749fd2262fe43acac83aae794758f168ed841115c",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 17,
+          "url": "packs/quietstart.qqmusic-free-listen-video/17.json",
+          "sha256": "dafa8f4c7dc46d280183b103beb42fc7018fce8cb733113992b4f56eef1992ef",
+          "minAppVersionCode": 129179,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2"
+            ]
+          }
+        },
+        {
+          "version": 18,
+          "url": "packs/quietstart.qqmusic-free-listen-video/18.json",
+          "sha256": "4398750c874d16eff80c35a3655508f1bbb0986d7029144f7156d37c4a0f318c",
+          "minAppVersionCode": 129179,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2"
+            ]
+          }
+        },
+        {
+          "version": 19,
+          "url": "packs/quietstart.qqmusic-free-listen-video/19.json",
+          "sha256": "a74a40fa5090e7f994d1f5c2fb1e98b731e5488b25a58344f78f59f04a44773f",
+          "minAppVersionCode": 129189,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2",
+              "action-visit-receipts.v1"
+            ]
+          }
+        },
+        {
+          "version": 20,
+          "url": "packs/quietstart.qqmusic-free-listen-video/20.json",
+          "sha256": "77a26c6cac1b17d3bd0720f91dac5dea9320a72f5028d07a8962e743d80638d9",
+          "minAppVersionCode": 129196,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "action-visit-receipts.v1"
+            ]
+          }
+        },
+        {
+          "version": 21,
+          "url": "packs/quietstart.qqmusic-free-listen-video/21.json",
+          "sha256": "e2f1e978f14080252064132e94e6ac5c6e469e6c35e1e11026e53f426fa83cc5",
+          "minAppVersionCode": 129200,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "action-visit-receipts.v1",
+              "input.select.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.splash-skip",
+      "name": "跳过开屏广告",
+      "releases": [
+        {
+          "version": 8,
+          "url": "packs/quietstart.splash-skip/8.json",
+          "sha256": "f2f91e2b60265dc05069d3b58e8a76ac0690d434999bc579d4c06edbc0e66c44",
+          "minAppVersionCode": 129527,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "declarative-task.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.taobao-taojinbi-earn",
+      "name": "淘宝淘金币赚金币任务",
+      "releases": [
+        {
+          "version": 9,
+          "url": "packs/quietstart.taobao-taojinbi-earn/9.json",
+          "sha256": "11d37f22b53770566e38b961d268f9104b04cfda44f0a90052ba197aea616821",
+          "minAppVersionCode": 129115,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 10,
+          "url": "packs/quietstart.taobao-taojinbi-earn/10.json",
+          "sha256": "1e3b34f4794417b70cc312b40d8043a631156cbf09724a553045d0354a502deb",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 12,
+          "url": "packs/quietstart.taobao-taojinbi-earn/12.json",
+          "sha256": "0a6dd7b21e9e987d0f8e1734d56df14a723534609bd91f5ac9880dc7f0fef786",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 13,
+          "url": "packs/quietstart.taobao-taojinbi-earn/13.json",
+          "sha256": "439de5e05fef6a9ad296b2f181af29068437b027d4ed060f6473173b1ba9fd62",
+          "minAppVersionCode": 129158,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 16,
+          "url": "packs/quietstart.taobao-taojinbi-earn/16.json",
+          "sha256": "e8d723deb2b8aa48871909026cfb06cfa61ef22481bdf79c757cf9eee69b2078",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 17,
+          "url": "packs/quietstart.taobao-taojinbi-earn/17.json",
+          "sha256": "71ac6524eaa5d890c72fa384e9277856d7703732d940d70bf9f56c4d0339ee0f",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 19,
+          "url": "packs/quietstart.taobao-taojinbi-earn/19.json",
+          "sha256": "9d9fc35748a98ca8090d7e9d0bbe85e9b082d789e9b4734547ef9c494163461e",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 20,
+          "url": "packs/quietstart.taobao-taojinbi-earn/20.json",
+          "sha256": "d7e4032c433e64606bc9d13a66170193749c223e6457b344304de2c9a789aa49",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 21,
+          "url": "packs/quietstart.taobao-taojinbi-earn/21.json",
+          "sha256": "8ec13789829ff638e860f10ff896a9c81b735f1214bcc3f892fc6f09e46fa21e",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 22,
+          "url": "packs/quietstart.taobao-taojinbi-earn/22.json",
+          "sha256": "3d2ae404c94a9ee219bbd21b914e06ce25b69b7c6c0736179fa3c445f024e888",
+          "minAppVersionCode": 129187,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 23,
+          "url": "packs/quietstart.taobao-taojinbi-earn/23.json",
+          "sha256": "74fa1982724bc6313a2eb7650f290b80611019f094b8b3096c55bb69ce2a70b4",
+          "minAppVersionCode": 129200,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1",
+              "query.snapshot-refs.v2",
+              "input.select.v1"
+            ]
+          }
+        },
+        {
+          "version": 24,
+          "url": "packs/quietstart.taobao-taojinbi-earn/24.json",
+          "sha256": "b0bc94aedb00dc22d27c5af0bfcd6f318774b54b7d3e18c993131d2993cf7672",
+          "minAppVersionCode": 129200,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1",
+              "query.snapshot-refs.v2",
+              "input.select.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.taobao-taojinbi-energy",
+      "name": "淘宝淘金币赚能量任务",
+      "releases": [
+        {
+          "version": 8,
+          "url": "packs/quietstart.taobao-taojinbi-energy/8.json",
+          "sha256": "3000be9283757fad829b774dd11a495f0f58c907d1ca1877a7cc35b2f5f7dce2",
+          "minAppVersionCode": 129115,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 9,
+          "url": "packs/quietstart.taobao-taojinbi-energy/9.json",
+          "sha256": "7e9f3925cbd10d1d188e3ebf65985dc8cc63a400cbfe309ef1dc47e342159b4d",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 11,
+          "url": "packs/quietstart.taobao-taojinbi-energy/11.json",
+          "sha256": "07d423336dfe849dcb99d842128faa7cf0535916260eda642371f0f7ce7e75b6",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 12,
+          "url": "packs/quietstart.taobao-taojinbi-energy/12.json",
+          "sha256": "7b77828a9dc7d076f71929b32b179d403619b9971b79f7bd4cff5ce152b7f062",
+          "minAppVersionCode": 129158,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 15,
+          "url": "packs/quietstart.taobao-taojinbi-energy/15.json",
+          "sha256": "1cbe3a99b3bba36587dd2ac3357e40b73cb34e2359e6f7430471e8f518310ab9",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 16,
+          "url": "packs/quietstart.taobao-taojinbi-energy/16.json",
+          "sha256": "7e75485ee26f608b82f5f6ffa12c892e6911ef13c57a84d07bf1592964ddd392",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 18,
+          "url": "packs/quietstart.taobao-taojinbi-energy/18.json",
+          "sha256": "a2f263e5c98581b0533e1b7654845e674d3c5728a2f9fd836819d37a204848c4",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 19,
+          "url": "packs/quietstart.taobao-taojinbi-energy/19.json",
+          "sha256": "f6f39478bb7bb54618d1bedb8c5fe7c8a11d88279d40f31639748bc2e708ab9f",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 20,
+          "url": "packs/quietstart.taobao-taojinbi-energy/20.json",
+          "sha256": "9a7b59839cbd47cfdd0c8901d699f8a88592e6df68c41a9602b8d7878f6140e1",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 21,
+          "url": "packs/quietstart.taobao-taojinbi-energy/21.json",
+          "sha256": "d5ac31092acd11b0196f90fad4cbda770f4312c4ad448abadfda00dc1a3d8dcd",
+          "minAppVersionCode": 129187,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1"
+            ]
+          }
+        },
+        {
+          "version": 22,
+          "url": "packs/quietstart.taobao-taojinbi-energy/22.json",
+          "sha256": "d2796b71f58896f798b873fa612591852ea60ae9e2d42f4182b72a8d3889beb3",
+          "minAppVersionCode": 129200,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1",
+              "query.snapshot-refs.v2",
+              "input.select.v1"
+            ]
+          }
+        },
+        {
+          "version": 23,
+          "url": "packs/quietstart.taobao-taojinbi-energy/23.json",
+          "sha256": "94403e503a79cedcb3a557b3e86246165390796566e1272d9a85b6cd7aeeacfb",
+          "minAppVersionCode": 129200,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "input.keyboard-dismiss.v1",
+              "query.snapshot-refs.v2",
+              "input.select.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.theme-free-gifts",
+      "name": "主题免费领好礼三段任务",
+      "releases": [
+        {
+          "version": 7,
+          "url": "packs/quietstart.theme-free-gifts/7.json",
+          "sha256": "92dfaf6c3ff186290877e3beb1b2053c080a82ca3ba5aa28f604461558aa1808",
+          "minAppVersionCode": 129115,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1"
+            ]
+          }
+        },
+        {
+          "version": 8,
+          "url": "packs/quietstart.theme-free-gifts/8.json",
+          "sha256": "315bacd1ff685e457a880f8696f303dc750dd506006be2dbe0c10994e9655375",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 9,
+          "url": "packs/quietstart.theme-free-gifts/9.json",
+          "sha256": "5ed500e493ea10bb0de8f89affd66832e0a7f75188562704abb9731e176cef2c",
+          "minAppVersionCode": 129121,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1"
+            ]
+          }
+        },
+        {
+          "version": 12,
+          "url": "packs/quietstart.theme-free-gifts/12.json",
+          "sha256": "02df40601bf5191e51aa2f8f9b72d69b8670beb1db6c4986160b6ffa6efa7ed3",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 13,
+          "url": "packs/quietstart.theme-free-gifts/13.json",
+          "sha256": "d806f61b60b81cdd30cea6bf1f10cf11b1ba0c61859b93a598a74fecc3fd5098",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 14,
+          "url": "packs/quietstart.theme-free-gifts/14.json",
+          "sha256": "0c28a910d440f7c6b8b4f6496cf770535cdae9009dba4816382e5a9f0de934a7",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 15,
+          "url": "packs/quietstart.theme-free-gifts/15.json",
+          "sha256": "d0d2e99a44c990e6ee334b1d6af2d5968a94d74e61ab1514498016d9d0d1d9dd",
+          "minAppVersionCode": 129161,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1"
+            ]
+          }
+        },
+        {
+          "version": 18,
+          "url": "packs/quietstart.theme-free-gifts/18.json",
+          "sha256": "87609867801f18a536e8729e01cbc8d07eec2bddabfd7815e0f316ba922a5fab",
+          "minAppVersionCode": 129202,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2",
+              "input.select.v1",
+              "input.select-bound.v1"
+            ]
+          }
+        },
+        {
+          "version": 20,
+          "url": "packs/quietstart.theme-free-gifts/20.json",
+          "sha256": "a0ac96c7260a08b5b88929e187b1ce3c999214f91f10bf1fd4a9c3af11fe6055",
+          "minAppVersionCode": 129202,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2",
+              "input.select.v1",
+              "input.select-bound.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quietstart.wechat-assist",
+      "name": "绿泡泡辅助",
+      "releases": [
+        {
+          "version": 2,
+          "url": "packs/quietstart.wechat-assist/2.json",
+          "sha256": "f32c4874f4941c28c0b8b9797cb0b9bad0412abdadcc39e9f29c9674d329741e",
+          "minAppVersionCode": 129555,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "declarative-task.v1",
+              "rules.policy-script.v1",
+              "rules.long-press-duration.v1",
+              "rules.policy-input-epoch.v1"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
