@@ -92,6 +92,31 @@
       "name": "鸿蒙星空小助手",
       "releases": [
         {
+          "version": 14,
+          "url": "packs/quietstart.harmony-star-assistant/14-2bf65c2c0f4be674b262e1735a846d17b98167e27703e565a3fbde01f69934af.json",
+          "sha256": "2bf65c2c0f4be674b262e1735a846d17b98167e27703e565a3fbde01f69934af",
+          "minAppVersionCode": 130047,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-actor.v1",
+              "config.v1",
+              "config-labels.v1",
+              "config-layout.v1",
+              "presentation-styles.v1",
+              "task-actor-codec.v1",
+              "task-actor-vision.v1",
+              "task-actor-image-template.v1",
+              "task-actor-image-components.v1",
+              "task-actor-context.v1"
+            ]
+          }
+        },
+        {
           "version": 13,
           "url": "packs/quietstart.harmony-star-assistant/13-805803e86014944851e8a184e0e3986de17bdcba738219b21bca5a45ba5ec426.json",
           "sha256": "805803e86014944851e8a184e0e3986de17bdcba738219b21bca5a45ba5ec426",
@@ -122,6 +147,34 @@
       "id": "quietstart.movie-free-member-install",
       "name": "视频免会员安装任务",
       "releases": [
+        {
+          "version": 12,
+          "url": "packs/quietstart.movie-free-member-install/12-0df634f411d09414b7b783d6f1c1d08b00ecfd567624f4e8b488c208bddf8b8f.json",
+          "sha256": "0df634f411d09414b7b783d6f1c1d08b00ecfd567624f4e8b488c208bddf8b8f",
+          "minAppVersionCode": 1320054,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "input.select.v1",
+              "input.select-bound.v1",
+              "query.chooser-arrival.v1",
+              "query.chooser-target-arrival.v1",
+              "query.row-completeness.v1",
+              "entry.control-targets.v1",
+              "state.previous-run-checkpoint.v1"
+            ]
+          }
+        },
         {
           "version": 5,
           "url": "packs/quietstart.movie-free-member-install/5-9c375e2d19f0b3688758399f2be07d664defeffa5b514622fa14acfebc1a7f95.json",
@@ -242,6 +295,28 @@
       "name": "汽水音乐免费畅听广告奖励",
       "releases": [
         {
+          "version": 6,
+          "url": "packs/quietstart.qishui-membership-rewards/6-4b40c9da4748504d099a1ebab8de2d83bcdb37f9182676fc2f8d583508dc91c0.json",
+          "sha256": "4b40c9da4748504d099a1ebab8de2d83bcdb37f9182676fc2f8d583508dc91c0",
+          "minAppVersionCode": 129247,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "query.snapshot-refs.v2",
+              "query.ocr-frame-reuse.v1",
+              "input.select.v1",
+              "input.select-visual.v1"
+            ]
+          }
+        },
+        {
           "version": 5,
           "url": "packs/quietstart.qishui-membership-rewards/5.json",
           "sha256": "682790cde43685036f7ac247c9612e841a6874763bcbac02304ffb9cb9fd0815",
@@ -358,6 +433,30 @@
       "id": "quietstart.taobao-taojinbi-earn",
       "name": "淘宝淘金币赚金币任务",
       "releases": [
+        {
+          "version": 20,
+          "url": "packs/quietstart.taobao-taojinbi-earn/20-7ca1edff357a88e0f5ab56f03d0f2a44b467ba915e16810327c0430a5f10cdb8.json",
+          "sha256": "7ca1edff357a88e0f5ab56f03d0f2a44b467ba915e16810327c0430a5f10cdb8",
+          "minAppVersionCode": 130050,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "config.v1",
+              "config-layout.v1",
+              "config.range.v1",
+              "input.keyboard-dismiss.v1",
+              "query.nodes-observation.v1",
+              "query.snapshot-refs.v2",
+              "input.select.v1",
+              "input.select-visual.v1"
+            ]
+          }
+        },
         {
           "version": 12,
           "url": "packs/quietstart.taobao-taojinbi-earn/12-34f4d6f0dc90a49959779d7b4c88b00f61e0518ae6be238ba03e4c54e0a2b8dd.json",

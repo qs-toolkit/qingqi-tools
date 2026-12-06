@@ -4,7 +4,7 @@ const payload=p=>Object.fromEntries(read(p).files.map(f=>[f.path,f.text]));
 const id='quietstart.qishui-membership-rewards';
 const channel='collections/composite';
  test(channel+' Qishui V5 preserves identity, configuration and input declarations while admitting the exact public-service badge',()=>{
-  const release=read(channel+'/index.json').packs.find(p=>p.id===id).releases[0];assert.equal(release.version,5);
+  const release=read(channel+'/index.json').packs.find(p=>p.id===id).releases.find(row=>row.version===5);assert.ok(release);
   const text=fs.readFileSync(path.join(root,channel,release.url),'utf8');
   assert.equal(crypto.createHash('sha256').update(text).digest('hex'),release.sha256);
   const before=payload(channel+'/packs/'+id+'/4.json'),after=payload(channel+'/'+release.url);

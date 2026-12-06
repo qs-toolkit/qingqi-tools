@@ -15,11 +15,37 @@ test('modern subscriptions use one signed catalog and preserve compatible packag
   assert.equal(fs.existsSync(path.join(base, 'v1')), false);
   assert.equal(checkCollection(base).packages, 14);
   const index = readIndex('index.json');
-  assert.equal(selectVersion(index, 'quietstart.harmony-star-assistant', 130047), 13);
+  assert.equal(selectVersion(index, 'quietstart.harmony-star-assistant', 130047), 14);
   assert.equal(selectVersion(index, 'quietstart.music-free-member-install', 130046), 6);
   assert.equal(selectVersion(index, 'quietstart.music-free-member-install', 130047), 8);
   assert.equal(selectVersion(index, 'quietstart.taobao-taojinbi-earn', 130049), 7);
-  assert.equal(selectVersion(index, 'quietstart.taobao-taojinbi-earn', 130050), 12);
+  assert.equal(selectVersion(index, 'quietstart.taobao-taojinbi-earn', 130050), 20);
+  assert.equal(selectVersion(index, 'quietstart.movie-free-member-install', 1320053), 5);
+  assert.equal(selectVersion(index, 'quietstart.movie-free-member-install', 1320054), 12);
+  assert.equal(selectVersion(index, 'quietstart.qishui-membership-rewards', 129247), 6);
+});
+
+test('publisher rotation keeps the previous signed releases reproducible', () => {
+  const catalog = readIndex('index.json');
+  const releases = new Map([
+    ['quietstart.harmony-star-assistant', [14, 13]],
+    ['quietstart.movie-free-member-install', [12, 5]],
+    ['quietstart.qishui-membership-rewards', [6, 5]],
+    ['quietstart.taobao-taojinbi-earn', [20, 12]]
+  ]);
+  const fingerprints = new Set();
+  const publicKey = release => {
+    const envelope = JSON.parse(fs.readFileSync(path.join(base, release.url), 'utf8'));
+    return JSON.parse(envelope.files.find(file => file.path === 'signature.json').text).publicKey;
+  };
+  for (const [id, [current, previous]] of releases) {
+    const pack = catalog.packs.find(row => row.id === id);
+    const newKey = publicKey(pack.releases.find(row => row.version === current));
+    const previousKey = publicKey(pack.releases.find(row => row.version === previous));
+    assert.notEqual(newKey, previousKey, id);
+    fingerprints.add(newKey);
+  }
+  assert.equal(fingerprints.size, 1);
 });
 
 test('historical release addresses and their original signatures stay readable', () => {
