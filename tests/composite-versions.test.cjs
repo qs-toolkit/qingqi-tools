@@ -23,6 +23,9 @@ test('modern subscriptions use one signed catalog and preserve compatible packag
   assert.equal(selectVersion(index, 'quietstart.movie-free-member-install', 1320053), 5);
   assert.equal(selectVersion(index, 'quietstart.movie-free-member-install', 1320054), 12);
   assert.equal(selectVersion(index, 'quietstart.qishui-membership-rewards', 129247), 6);
+  assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1320154), 2);
+  assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1320155), 3);
+  assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1330001), 3);
 });
 
 test('publisher rotation keeps the previous signed releases reproducible', () => {

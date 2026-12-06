@@ -58,6 +58,7 @@ test('declarative carrier rejects undeclared script payloads and entry points', 
 function verifyPressMutations(t, edits, reason) {
   const pack = structuredClone(currentIndex.packs.find(row => row.id === 'quietstart.wechat-assist'));
   const release = pack.releases[0];
+  pack.releases = [release];
   const signed = fs.readFileSync(path.join(base, release.url), 'utf8');
   const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'quietstart-policy-'));
   t.after(() => fs.rmSync(folder, { recursive: true, force: true }));

@@ -8,7 +8,7 @@ https://raw.githubusercontent.com/qs-toolkit/qingqi-tools/main/collections/compo
 
 原综合仓 `v1/` 和 `v1/latest/` 入口已迁移。在轻启中仍保存这两个地址的用户可将订阅地址换为上方链接。仓库根目录的原单配置索引供旧客户端使用，支持渠道发现的轻启会从该地址进入新综合目录。原综合历史版本可通过 [历史索引](index-legacy.json) 和 [历史记录](README-legacy.md) 查询。
 
-当前综合仓，共 **14 个工具包、21 份签名正文**。轻启按本体版本、系统 API 与宿主能力选择兼容版本。历次发布正文保留原签名。金铲铲保持停用。
+当前综合仓，共 **14 个工具包、22 份签名正文**。轻启按本体版本、系统 API 与宿主能力选择兼容版本。历次发布正文保留原签名。金铲铲保持停用。
 
 | 工具包 | 最新版本 | 最低宿主版本号 |
 | --- | ---: | ---: |
@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/qs-toolkit/qingqi-tools/main/collections/compo
 | 淘宝淘金币赚金币任务 | V20 | 130050 |
 | 淘宝淘金币赚能量任务 | V6 | 129200 |
 | 主题免费领好礼三段任务 | V6 | 129398 |
-| 绿泡泡辅助 | V2 | 129555 |
+| 绿泡泡辅助 | V3 | 1320155 |
 
 开屏 V8 更换了包标识和发布者。仍装有旧开屏包的用户，请移除旧包后安装 V8。
 
@@ -37,3 +37,7 @@ https://raw.githubusercontent.com/qs-toolkit/qingqi-tools/main/collections/compo
 - 淘宝淘金币赚金币任务 V20。改进下方更多任务的扫描、滑动和进店后的任务接续。 [原签名 V12](packs/quietstart.taobao-taojinbi-earn/12-34f4d6f0dc90a49959779d7b4c88b00f61e0518ae6be238ba03e4c54e0a2b8dd.json)
 
 本批由工具仓新发布者签发，首次安装时请核对并确认发布者。已安装原签名版本的轻启会保留原发布者绑定，移除旧包也会保留该绑定。已有绑定的用户可以继续使用原签名版本。
+
+## 2026-12-07 工具包更新
+
+- 绿泡泡辅助 V3。原图与聊天优先读取局部控件树，语音转文字提速，页面移动后按新布局接续。 [绿泡泡辅助 V2](packs/quietstart.wechat-assist/2-d7a541006d8d9b0adb6fb0e49e0a1edf032fb3d8ae465e8a100651869a55ef32.json)
