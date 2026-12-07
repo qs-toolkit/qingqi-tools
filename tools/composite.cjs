@@ -24,6 +24,7 @@ function checkCollection(directory, indexName = 'index.json') {
       const envelope = JSON.parse(text), files = new Map();
       ensure(envelope.schema === 5 && envelope.kind === 'quietstart-toolkit-text' && Array.isArray(envelope.files), 'signed-carrier-required');
       for (const file of envelope.files) { ensure(file && typeof file.path === 'string' && typeof file.text === 'string' && !files.has(file.path), 'duplicate-payload'); files.set(file.path, file.text); }
+      ensure(!files.get('main.mjs')?.includes('__qsModeTest'), 'device-fixture-in-release');
       const list = files.get('files.json'), signature = JSON.parse(files.get('signature.json'));
       const manifest = JSON.parse(files.get('manifest.json'));
       const declarative = manifest.profile === 'declarative-task/1';
