@@ -144,6 +144,29 @@
       ]
     },
     {
+      "id": "quietstart.manual-learning",
+      "name": "手抓千层包",
+      "releases": [
+        {
+          "version": 2,
+          "url": "packs/quietstart.manual-learning/2-ce6ff0ceffae50d5fd44a04291f291bd5653a2a452f72bd91bda836fcd868322.json",
+          "sha256": "ce6ff0ceffae50d5fd44a04291f291bd5653a2a452f72bd91bda836fcd868322",
+          "minAppVersionCode": 1330002,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 24,
+            "features": [
+              "declarative-task.v1",
+              "rules.manual-foreground.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "quietstart.movie-free-member-install",
       "name": "视频免会员安装任务",
       "releases": [
