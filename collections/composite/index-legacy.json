@@ -1769,9 +1769,9 @@
       "name": "跳过开屏广告",
       "releases": [
         {
-          "version": 8,
-          "url": "packs/quietstart.splash-skip/8.json",
-          "sha256": "f2f91e2b60265dc05069d3b58e8a76ac0690d434999bc579d4c06edbc0e66c44",
+          "version": 9,
+          "url": "packs/quietstart.splash-skip/9.json",
+          "sha256": "24250cd785ffe5fc562b28bbcac67957db86ec238381e5c05e972c3f28e8f8ed",
           "minAppVersionCode": 129527,
           "requires": {
             "hostApi": {

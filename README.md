@@ -1,6 +1,6 @@
 # 轻启工具包订阅
 
-**跳过开屏广告 V8 已更新。** 已安装旧版的用户，请删除旧版后从综合工具包商店安装 V8。 [安装说明](collections/composite/README.md#2026-11-21-跳过开屏广告-v8)
+**[跳过开屏广告 V9](collections/composite/packs/quietstart.splash-skip/9.json)** 支持识别前倾、后倾、倾斜和翻转手机的广告跳转提示。已装 V8 可直接更新。
 
 订阅地址（在轻启「工具包 → 导入 → 订阅链接」里粘贴）：
 

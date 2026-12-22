@@ -22,11 +22,23 @@ test('signed declarative package is admitted without placeholder JavaScript', t 
   assert.equal(checkCollection(fixture(t)).packages, 1);
   assert.equal(checkCollection(base).packages, currentIndex.packs.length);
 });
-test('splash V8 replaces the old listing in every composite index under a new signer', () => {
+test('splash V9 retains the V8 signer and recognizes motion-based landing prompts', () => {
   const previous = JSON.parse(fs.readFileSync(path.join(base, 'packs/quietstart.splash-ad/7.json'), 'utf8'));
   const field = (envelope, name) => JSON.parse(envelope.files.find(row => row.path === name).text);
   const priorSigner = field(previous, 'signature.json'), nextSigner = field(source, 'signature.json');
   assert.notEqual(priorSigner.publicKey, nextSigner.publicKey);
+  const v8 = JSON.parse(fs.readFileSync(path.join(base, 'packs/quietstart.splash-skip/8.json'), 'utf8'));
+  assert.equal(nextSigner.publicKey, field(v8, 'signature.json').publicKey);
+  assert.deepEqual(field(source, 'manifest.json'), { ...field(v8, 'manifest.json'), version: 9 });
+  const evidence = field(source, 'rules.json').steps[0].need.evidence;
+  const motion = text => evidence.shake.some(pattern => new RegExp(pattern).test(text));
+  for (const action of ['前倾', '后倾', '倾斜', '翻转']) {
+    assert.ok(motion(action + '手机跳转至天猫'));
+    assert.ok(motion('手机' + action + '，查看详情'));
+    assert.ok(!motion(action + '手机'));
+    assert.ok(!motion(action + '手机打开手电筒'));
+  }
+  assert.ok(evidence.jump.some(pattern => new RegExp(pattern).test('跳转至天猫')));
   const rules = field(source, 'rules.json'), manifest = field(source, 'manifest.json');
   assert.equal(manifest.entries.rules, 'rules.json');
   assert.equal(manifest.publisher.keyId, nextSigner.keyId);
