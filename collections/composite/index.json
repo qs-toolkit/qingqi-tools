@@ -92,9 +92,9 @@
       "name": "鸿蒙星空小助手",
       "releases": [
         {
-          "version": 15,
-          "url": "packs/quietstart.harmony-star-assistant/15-7c7ba6ae1577fe23e1d1693af7b8667275e093a5c096a92289537bf2754764a9.json",
-          "sha256": "7c7ba6ae1577fe23e1d1693af7b8667275e093a5c096a92289537bf2754764a9",
+          "version": 58,
+          "url": "packs/quietstart.harmony-star-assistant/58-3729034d7e0bce3f2395517fdb93caa71f51c99f3a63f1f74b87a6ac20a7ac6f.json",
+          "sha256": "3729034d7e0bce3f2395517fdb93caa71f51c99f3a63f1f74b87a6ac20a7ac6f",
           "minAppVersionCode": 130047,
           "requires": {
             "hostApi": {

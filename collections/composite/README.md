@@ -14,7 +14,7 @@ https://raw.githubusercontent.com/qs-toolkit/qingqi-tools/main/collections/compo
 | --- | ---: | ---: |
 | 酷狗概念版每日签到 | V4 | 129399 |
 | 云盘免费领50GB安装任务 | V6 | 129394 |
-| 鸿蒙星空小助手 | V15 | 130047 |
+| 鸿蒙星空小助手 | V58 | 130047 |
 | 手抓千层包 | V2 | 1330002 |
 | 视频免会员安装任务 | V12 | 1320054 |
 | 音乐免会员安装任务 | V8 | 130047 |
@@ -43,3 +43,4 @@ https://raw.githubusercontent.com/qs-toolkit/qingqi-tools/main/collections/compo
 
 - 绿泡泡辅助 V3。原图与聊天优先读取局部控件树，语音转文字提速，页面移动后按新布局接续。 [绿泡泡辅助 V2](packs/quietstart.wechat-assist/2-d7a541006d8d9b0adb6fb0e49e0a1edf032fb3d8ae465e8a100651869a55ef32.json)
 - 鸿蒙星空小助手 V15。修复选种忽略「老花优先」「新花优先」的问题。沿用 V14 发布者，可直接覆盖升级。
+- 鸿蒙星空小助手 V58。优化满种花田定位和整片收种，改进订单处理和好友花园返回后的任务接续。已装 V15 可直接更新。
