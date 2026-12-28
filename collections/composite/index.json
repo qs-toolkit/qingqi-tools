@@ -92,9 +92,9 @@
       "name": "鸿蒙星空小助手",
       "releases": [
         {
-          "version": 65,
-          "url": "packs/quietstart.harmony-star-assistant/65-c406e3d1dca6e885ed525e44aa4a817d8f5df565931838ba950f7898b5e115cd.json",
-          "sha256": "c406e3d1dca6e885ed525e44aa4a817d8f5df565931838ba950f7898b5e115cd",
+          "version": 73,
+          "url": "packs/quietstart.harmony-star-assistant/73-8dce26b112e03ade83a0f1627bdd6ae8ae0b4f58fa6409078000a1ce36437934.json",
+          "sha256": "8dce26b112e03ade83a0f1627bdd6ae8ae0b4f58fa6409078000a1ce36437934",
           "minAppVersionCode": 130047,
           "requires": {
             "hostApi": {
@@ -589,6 +589,25 @@
       "id": "quietstart.wechat-assist",
       "name": "绿泡泡辅助",
       "releases": [
+        {
+          "version": 6,
+          "url": "packs/quietstart.wechat-assist/6-8bb55ee55dd8aa3fcd48d8276ae43b080497b83cced357e24f87c1a758151a68.json",
+          "sha256": "8bb55ee55dd8aa3fcd48d8276ae43b080497b83cced357e24f87c1a758151a68",
+          "minAppVersionCode": 1340156,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "declarative-task.v1",
+              "rules.policy-script.v1",
+              "rules.long-press-duration.v1",
+              "rules.policy-input-epoch.v1"
+            ]
+          }
+        },
         {
           "version": 3,
           "url": "packs/quietstart.wechat-assist/3-e71c6d821fc7b3cd758d17216dbd6b9c4dd25a3c13408c7069252959fd3a688c.json",

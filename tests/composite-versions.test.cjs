@@ -15,7 +15,7 @@ test('modern subscriptions use one signed catalog and preserve compatible packag
   assert.equal(fs.existsSync(path.join(base, 'v1')), false);
   assert.equal(checkCollection(base).packages, 15);
   const index = readIndex('index.json');
-  assert.equal(selectVersion(index, 'quietstart.harmony-star-assistant', 130047), 65);
+  assert.equal(selectVersion(index, 'quietstart.harmony-star-assistant', 130047), 73);
   assert.equal(selectVersion(index, 'quietstart.music-free-member-install', 130046), 6);
   assert.equal(selectVersion(index, 'quietstart.music-free-member-install', 130047), 8);
   assert.equal(selectVersion(index, 'quietstart.taobao-taojinbi-earn', 130049), 7);
@@ -26,12 +26,15 @@ test('modern subscriptions use one signed catalog and preserve compatible packag
   assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1320154), 2);
   assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1320155), 3);
   assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1330001), 3);
+  assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1340155), 3);
+  assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1340156), 6);
+  assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1350001), 6);
 });
 
 test('publisher rotation keeps the previous signed releases reproducible', () => {
   const catalog = readIndex('index.json');
   const releases = new Map([
-    ['quietstart.harmony-star-assistant', [65, 13]],
+    ['quietstart.harmony-star-assistant', [73, 13]],
     ['quietstart.movie-free-member-install', [12, 5]],
     ['quietstart.qishui-membership-rewards', [6, 5]],
     ['quietstart.taobao-taojinbi-earn', [20, 12]]
