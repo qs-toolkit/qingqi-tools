@@ -27,8 +27,8 @@ test('modern subscriptions use one signed catalog and preserve compatible packag
   assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1320155), 3);
   assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1330001), 3);
   assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1340155), 3);
-  assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1340156), 6);
-  assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1350001), 6);
+  assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1340156), 4);
+  assert.equal(selectVersion(index, 'quietstart.wechat-assist', 1350001), 4);
 });
 
 test('publisher rotation keeps the previous signed releases reproducible', () => {

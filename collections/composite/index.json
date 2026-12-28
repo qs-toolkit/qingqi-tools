@@ -590,9 +590,9 @@
       "name": "绿泡泡辅助",
       "releases": [
         {
-          "version": 6,
-          "url": "packs/quietstart.wechat-assist/6-8bb55ee55dd8aa3fcd48d8276ae43b080497b83cced357e24f87c1a758151a68.json",
-          "sha256": "8bb55ee55dd8aa3fcd48d8276ae43b080497b83cced357e24f87c1a758151a68",
+          "version": 4,
+          "url": "packs/quietstart.wechat-assist/4-915a37b4d6cd313224ff35aa4e577fee5b1820b92a63e4b4f6ebdfbd832b9b28.json",
+          "sha256": "915a37b4d6cd313224ff35aa4e577fee5b1820b92a63e4b4f6ebdfbd832b9b28",
           "minAppVersionCode": 1340156,
           "requires": {
             "hostApi": {
