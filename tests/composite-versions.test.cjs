@@ -13,8 +13,9 @@ function selectVersion(index, id, host) {
 
 test('modern subscriptions use one signed catalog and preserve compatible package releases', () => {
   assert.equal(fs.existsSync(path.join(base, 'v1')), false);
-  assert.equal(checkCollection(base).packages, 15);
+  assert.equal(checkCollection(base).packages, 16);
   const index = readIndex('index.json');
+  assert.equal(selectVersion(index, 'quietstart.screenshot-frame', 130046), 1);
   assert.equal(selectVersion(index, 'quietstart.harmony-star-assistant', 130047), 73);
   assert.equal(selectVersion(index, 'quietstart.music-free-member-install', 130046), 6);
   assert.equal(selectVersion(index, 'quietstart.music-free-member-install', 130047), 8);

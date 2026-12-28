@@ -431,6 +431,31 @@
       ]
     },
     {
+      "id": "quietstart.screenshot-frame",
+      "name": "带壳截图",
+      "releases": [
+        {
+          "version": 1,
+          "url": "packs/quietstart.screenshot-frame/1.json",
+          "sha256": "a5f15c082c559bfe5cc2eb6288c0f2ede6348b3b0e05aa56ce39e087e35502ad",
+          "minAppVersionCode": 130046,
+          "requires": {
+            "hostApi": {
+              "major": 1,
+              "minMinor": 0
+            },
+            "minPlatformApi": 26,
+            "features": [
+              "task-intent.v1",
+              "query.snapshot-refs.v2",
+              "query.event-scene.v1",
+              "input.select.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "quietstart.splash-skip",
       "name": "跳过开屏广告",
       "releases": [
